@@ -1,0 +1,10 @@
+{
+  "schema": { "type": "json-schema", "source": "./examples/user-schema.json" },
+  "count": 100,
+  "seed": 42,
+  "output": {
+    "format": "json",
+    "file": "./output/users.json"
+  },
+  "locale": "en"
+}
